@@ -1,6 +1,9 @@
 # Change Log
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## 1.6.6
+* Updated dependencies and build tooling to latest major versions
+
 ## 1.6.5
 * Updated packages, replaced flowtype with TypeScript, Yarn with NPM
 

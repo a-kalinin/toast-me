@@ -1,5 +1,3 @@
-const chalk = require('chalk');
-
 const port = process.env.PORT || 3005;
 
 async function main() {
@@ -20,7 +18,7 @@ async function main() {
     (async () => {
       await server.start();
       console.log();
-      console.log(chalk.green(`dev server listening on port ${port}`));
+      console.log(`dev server listening on port ${port}`);
       console.log();
       devIsRunning = true;
     })();
@@ -34,7 +32,7 @@ async function main() {
       return;
     }
     console.log();
-    console.log(chalk.blue('Compiler ToastMe cycle run successfully'));
+    console.log('Compiler ToastMe cycle run successfully');
     runDev();
   });
 }

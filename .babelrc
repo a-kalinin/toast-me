@@ -1,8 +1,8 @@
 {
   "presets": [
-    "@babel/env",
+    "@babel/preset-env",
     "@babel/preset-typescript",
-    "@babel/react"
+    "@babel/preset-react"
   ],
   "plugins": [],
   "env": {

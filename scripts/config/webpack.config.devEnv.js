@@ -46,6 +46,7 @@ const config = {
               options: {
                 importLoaders: 1,
                 modules: {
+                  namedExport: false,
                   localIdentName: '[name]__[local]___[hash:base64:5]'
                 }
               },

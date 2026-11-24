@@ -1,6 +1,4 @@
-const chalk = require('chalk');
-
-console.log(chalk.green('Reading jest config'));
+console.log('Reading jest config');
 
 module.exports = {
   verbose: true,
